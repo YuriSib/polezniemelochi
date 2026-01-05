@@ -1,0 +1,43 @@
+1. Файлы операционных систем и IDE
+.DS_Store
+.idea/
+.vscode/
+
+# 2. Виртуальное окружение
+venv/
+env/
+
+# 3. Зависимости Python
+__pycache__/
+*.pyc
+*.pyd
+
+# 4. Файлы, специфичные для Django
+media/
+static/
+__init__.py
+config.py
+
+# 5. Файлы конфигурации и логов
+*.log
+local_settings.py
+.env
+
+# Медиафайлы
+*.jpg
+*.png
+*.webp
+*.svg
+*.ico
+
+# Прочие файлы
+*.db
+*.json
+*.scss
+*.md
+*.eot
+*.ttf
+*.woff
+*.woff2
+*.xml
+
