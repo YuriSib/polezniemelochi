@@ -1,0 +1,6 @@
+version: "2"
+syncs:
+  pm-sync: # имя синхронизации
+    src: './srv/polezniemelochi.ru/PM' # путь на хосте
+    sync_host: 'native_osx' # для macOS, для других ОС можно убрать
+    sync_container_path: '/pol_mel' # путь в контейнере

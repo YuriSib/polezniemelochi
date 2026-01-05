@@ -1,0 +1,30 @@
+services:
+  pm_postgres:
+    image: postgres:17
+    environment:
+      - LANG=C.UTF-8
+    container_name: pm_postgres
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    env_file:
+      - .env
+
+  pm_project:
+    build:
+      dockerfile: Dockerfile
+      context: .
+    container_name: pm_docker
+    depends_on:
+      - pm_postgres
+    volumes:
+      - ./:/pol_mel
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+
+volumes:
+  postgres_data:
+    external: true
